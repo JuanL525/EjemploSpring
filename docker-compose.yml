@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  app-spring:
+    build: .
+    image: springboot-hola:latest
+    container_name: contenedor-spring-volume
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./src/main/resources/peliculas.sql:/app/data/peliculas.sql
+    restart: unless-stopped
