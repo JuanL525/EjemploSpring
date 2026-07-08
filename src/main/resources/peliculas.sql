@@ -13,7 +13,6 @@ CREATE TABLE peliculas (
 
 -- Insertar registros de ejemplo
 INSERT INTO peliculas (titulo, director, anio, genero) VALUES
-('Inception', 'Christopher Nolan', 2010, 'Ciencia ficción'),
 ('Parasite', 'Bong Joon-ho', 2019, 'Drama'),
 ('Interstellar', 'Christopher Nolan', 2014, 'Ciencia ficción'),
 ('The Godfather', 'Francis Ford Coppola', 1972, 'Crimen'),
@@ -27,4 +26,5 @@ INSERT INTO peliculas (titulo, director, anio, genero) VALUES
 ('City of God', 'Fernando Meirelles', 2002, 'Crimen'),
 ('La La Land', 'Damien Chazelle', 2016, 'Musical'),
 ('Gladiator', 'Ridley Scott', 2000, 'Acción'),
-('Titanic', 'James Cameron', 1997, 'Romance');
+('Avatar', 'James Cameron', 2009, 'Ciencia ficcion'),
+('Avatar', 'James Cameron', 2009, 'Ciencia ficción');
